@@ -163,7 +163,7 @@ function FieldError({ errors }: { errors: unknown[] }) {
   const messages = errors.filter(Boolean).map(String);
   if (messages.length === 0) return null;
   return (
-    <p role="alert" className="mt-2 text-[11px] font-sans text-[#bd5736]">
+    <p role="alert" className="mt-2 text-[11px] font-sans text-[#B42318]">
       {messages[0]}
     </p>
   );
@@ -213,7 +213,7 @@ export default function RegistrationForm() {
   if (submittedData) {
     return (
       <div className="border border-[#c9c6bb] bg-[#faf9f5] p-6 sm:p-10">
-        <div className="inline-block bg-[#bd5736] px-3 py-1 text-[10px] font-sans text-white">
+        <div className="inline-block bg-[#0D5262] px-3 py-1 text-[10px] font-sans text-white">
           ثبت‌نام تکمیل شد
         </div>
         <h3 className="mt-5 font-serif text-2xl sm:text-3xl">
@@ -282,15 +282,15 @@ export default function RegistrationForm() {
                   onClick={() => field.handleChange("individual")}
                   className={`flex flex-col items-start border p-4 text-right transition-all sm:p-5 ${
                     !isTeam
-                      ? "border-[#191916] bg-[#191916] text-white"
-                      : "border-[#c9c6bb] bg-transparent text-[#191916] hover:border-[#191916]"
+                      ? "border-[#0D5262] bg-[#0D5262] text-white"
+                      : "border-[#c9c6bb] bg-transparent text-[#191916] hover:border-[#0D5262]"
                   }`}
                 >
                   <div className="flex w-full items-center justify-between">
                     <span className="font-serif text-lg">شرکت انفرادی</span>
                     <span
                       className={`h-2.5 w-2.5 rounded-full ${
-                        !isTeam ? "bg-[#bd5736]" : "border border-[#aaa79c]"
+                        !isTeam ? "bg-white" : "border border-[#aaa79c]"
                       }`}
                     />
                   </div>
@@ -313,8 +313,8 @@ export default function RegistrationForm() {
                   }}
                   className={`flex flex-col items-start border p-4 text-right transition-all sm:p-5 ${
                     isTeam
-                      ? "border-[#191916] bg-[#191916] text-white"
-                      : "border-[#c9c6bb] bg-transparent text-[#191916] hover:border-[#191916]"
+                      ? "border-[#0D5262] bg-[#0D5262] text-white"
+                      : "border-[#c9c6bb] bg-transparent text-[#191916] hover:border-[#0D5262]"
                   }`}
                 >
                   <div className="flex w-full items-center justify-between">
@@ -323,7 +323,7 @@ export default function RegistrationForm() {
                     </span>
                     <span
                       className={`h-2.5 w-2.5 rounded-full ${
-                        isTeam ? "bg-[#bd5736]" : "border border-[#aaa79c]"
+                        isTeam ? "bg-white" : "border border-[#aaa79c]"
                       }`}
                     />
                   </div>
@@ -385,7 +385,7 @@ export default function RegistrationForm() {
                   onBlur={field.handleBlur}
                   onChange={(e) => field.handleChange(e.target.value)}
                   placeholder="مثال: سارا"
-                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                 />
                 <FieldError errors={field.state.meta.errors} />
               </div>
@@ -421,7 +421,7 @@ export default function RegistrationForm() {
                   onBlur={field.handleBlur}
                   onChange={(e) => field.handleChange(e.target.value)}
                   placeholder="مثال: رادمنش"
-                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                 />
                 <FieldError errors={field.state.meta.errors} />
               </div>
@@ -468,7 +468,7 @@ export default function RegistrationForm() {
                     )
                   }
                   placeholder="09123456789"
-                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                 />
                 <FieldError errors={field.state.meta.errors} />
               </div>
@@ -513,7 +513,7 @@ export default function RegistrationForm() {
                     )
                   }
                   placeholder="0012345678"
-                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                 />
                 <FieldError errors={field.state.meta.errors} />
               </div>
@@ -554,7 +554,7 @@ export default function RegistrationForm() {
                   onBlur={field.handleBlur}
                   onChange={(e) => field.handleChange(e.target.value)}
                   placeholder="architect@example.com"
-                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                 />
                 <FieldError errors={field.state.meta.errors} />
               </div>
@@ -587,7 +587,7 @@ export default function RegistrationForm() {
                 >
                   رمز عبور *
                 </label>
-                <div className="relative flex items-center border-b border-[#c9c6bb] focus-within:border-[#bd5736]">
+                <div className="relative flex items-center border-b border-[#c9c6bb] focus-within:border-[#0D5262]">
                   <button
                     type="button"
                     onClick={() => setShowPassword((prev) => !prev)}
@@ -636,7 +636,7 @@ export default function RegistrationForm() {
                   onBlur={field.handleBlur}
                   onChange={(e) => field.handleChange(e.target.value)}
                   placeholder="مثال: دانشگاه تهران"
-                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                 />
                 <FieldError errors={field.state.meta.errors} />
               </div>
@@ -669,7 +669,7 @@ export default function RegistrationForm() {
                   onBlur={field.handleBlur}
                   onChange={(e) => field.handleChange(e.target.value)}
                   placeholder="مثال: مهندسی معماری"
-                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                  className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                 />
                 <FieldError errors={field.state.meta.errors} />
               </div>
@@ -736,7 +736,7 @@ export default function RegistrationForm() {
                       onBlur={field.handleBlur}
                       onChange={(e) => field.handleChange(e.target.value)}
                       placeholder="مثال: استودیو فرم و فضا"
-                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-3 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                     />
                     <FieldError errors={field.state.meta.errors} />
                   </div>
@@ -763,7 +763,7 @@ export default function RegistrationForm() {
                                 <span
                                   key={i}
                                   className={`h-2 w-5 transition-colors ${
-                                    i < count ? "bg-[#bd5736]" : "bg-[#c9c6bb]"
+                                    i < count ? "bg-[#0D5262]" : "bg-[#c9c6bb]"
                                   }`}
                                 />
                               ),
@@ -777,7 +777,7 @@ export default function RegistrationForm() {
                             onClick={() =>
                               membersField.pushValue(emptyMember())
                             }
-                            className="text-xs font-semibold text-[#bd5736] transition-colors hover:text-[#191916]"
+                            className="text-xs font-semibold text-[#0D5262] transition-colors hover:text-[#191916]"
                           >
                             + افزودن عضو جدید
                           </button>
@@ -801,7 +801,7 @@ export default function RegistrationForm() {
                                   onClick={() =>
                                     membersField.removeValue(index)
                                   }
-                                  className="text-[11px] text-[#77756e] transition-colors hover:text-[#bd5736]"
+                                  className="text-[11px] text-[#77756e] transition-colors hover:text-[#0D5262]"
                                 >
                                   حذف عضو ×
                                 </button>
@@ -850,7 +850,7 @@ export default function RegistrationForm() {
                                         subField.handleChange(e.target.value)
                                       }
                                       placeholder="نام عضو"
-                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                                     />
                                     <FieldError
                                       errors={subField.state.meta.errors}
@@ -900,7 +900,7 @@ export default function RegistrationForm() {
                                         subField.handleChange(e.target.value)
                                       }
                                       placeholder="نام خانوادگی عضو"
-                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                                     />
                                     <FieldError
                                       errors={subField.state.meta.errors}
@@ -955,7 +955,7 @@ export default function RegistrationForm() {
                                         subField.handleChange(e.target.value)
                                       }
                                       placeholder="member@example.com"
-                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-left font-sans text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                                     />
                                     <FieldError
                                       errors={subField.state.meta.errors}
@@ -1005,7 +1005,7 @@ export default function RegistrationForm() {
                                         subField.handleChange(e.target.value)
                                       }
                                       placeholder="مثال: دانشگاه تهران"
-                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                                     />
                                     <FieldError
                                       errors={subField.state.meta.errors}
@@ -1056,7 +1056,7 @@ export default function RegistrationForm() {
                                         subField.handleChange(e.target.value)
                                       }
                                       placeholder="مثال: مهندسی معماری"
-                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                                     />
                                     <FieldError
                                       errors={subField.state.meta.errors}
@@ -1106,7 +1106,7 @@ export default function RegistrationForm() {
                                         subField.handleChange(e.target.value)
                                       }
                                       placeholder="مثال: طراح معمار، مدل‌ساز سه‌بعدی"
-                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#bd5736]"
+                                      className="block w-full border-b border-[#c9c6bb] bg-transparent py-2.5 text-sm outline-none transition-colors placeholder:text-[#aaa79c] focus:border-[#0D5262]"
                                     />
                                     <FieldError
                                       errors={subField.state.meta.errors}
@@ -1124,7 +1124,7 @@ export default function RegistrationForm() {
                         <button
                           type="button"
                           onClick={() => membersField.pushValue(emptyMember())}
-                          className="w-full border border-dashed border-[#aaa79c] py-3.5 text-xs text-[#55534d] transition-colors hover:border-[#bd5736] hover:text-[#bd5736]"
+                          className="w-full border border-dashed border-[#aaa79c] py-3.5 text-xs text-[#55534d] transition-colors hover:border-[#0D5262] hover:text-[#0D5262]"
                         >
                           + افزودن عضو دیگر (
                           {PERSIAN_NUMBERS[MAX_TEAM_MEMBERS - count]} ظرفیت
@@ -1148,7 +1148,7 @@ export default function RegistrationForm() {
       {apiError && (
         <div
           role="alert"
-          className="border border-[#bd5736] bg-[#bd5736]/10 px-4 py-3 text-xs leading-6 text-[#bd5736]"
+          className="border border-[#FDA29B] bg-[#FEF3F2] px-4 py-3 text-xs leading-6 text-[#B42318]"
         >
           {apiError}
         </div>
@@ -1170,7 +1170,7 @@ export default function RegistrationForm() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="shrink-0 bg-[#bd5736] px-8 py-4 text-xs font-semibold text-white transition-colors hover:bg-[#a4472b] disabled:cursor-not-allowed disabled:opacity-60"
+                className="shrink-0 bg-[#0D5262] px-8 py-4 text-xs font-semibold text-white transition-colors hover:bg-[#09424F] disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {isSubmitting
                   ? "در حال ثبت اطلاعات..."

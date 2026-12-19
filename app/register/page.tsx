@@ -1,5 +1,6 @@
 import Link from "next/link";
 import RegistrationForm from "@/features/auth/components/RegisterationForm";
+
 export default function RegisterPage() {
   return (
     <main
@@ -39,7 +40,7 @@ export default function RegisterPage() {
             <h1 className="font-serif text-3xl leading-[1.45] sm:text-4xl md:text-5xl">
               ثبت‌نام و ایجاد
               <br />
-              <span className="text-[#bd5736]">حساب شرکت‌کننده</span>
+              <span className="text-[#0D5262]">حساب شرکت‌کننده</span>
             </h1>
 
             <p className="mt-6 max-w-md text-sm leading-8 text-[#55534d]">
@@ -50,14 +51,15 @@ export default function RegisterPage() {
 
             <div className="mt-10 space-y-4 border-t border-[#c9c6bb] pt-8 text-xs text-[#66645d]">
               <div className="flex items-start gap-3">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#bd5736]" />
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0D5262]" />
                 <p className="leading-6">
                   <strong className="text-[#191916]">ظرفیت تیم‌ها:</strong> هر
                   گروه می‌تواند حداکثر تا ۴ عضو معرفی کند.
                 </p>
               </div>
+
               <div className="flex items-start gap-3">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#bd5736]" />
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0D5262]" />
                 <p className="leading-6">
                   <strong className="text-[#191916]">
                     ترکیب میان‌رشته‌ای:
@@ -66,8 +68,9 @@ export default function RegisterPage() {
                   است.
                 </p>
               </div>
+
               <div className="flex items-start gap-3">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#bd5736]" />
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0D5262]" />
                 <p className="leading-6">
                   <strong className="text-[#191916]">
                     مهلت نهایی ثبت‌نام:
