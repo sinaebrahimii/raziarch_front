@@ -6,7 +6,11 @@ import { cookies } from "next/headers";
 const ACCESS_TOKEN_COOKIE = "access_token";
 const REFRESH_TOKEN_COOKIE = "refresh_token";
 
-const isProd = process.env.NODE_ENV === "production";
+// Browsers drop `Secure` cookies over plain HTTP, so this must be switchable.
+// COOKIE_SECURE=true|false overrides; otherwise falls back to NODE_ENV.
+const isSecure = process.env.COOKIE_SECURE
+  ? process.env.COOKIE_SECURE === "true"
+  : process.env.NODE_ENV === "production";
 
 export async function setAuthTokens(
   accessToken: string,
@@ -16,7 +20,7 @@ export async function setAuthTokens(
 
   cookieStore.set(ACCESS_TOKEN_COOKIE, accessToken, {
     httpOnly: true,
-    secure: isProd, // Allows http://localhost in dev, enforces HTTPS in prod
+    secure: isSecure,
     sameSite: "lax",
     path: "/",
     maxAge: 60 * 60 * 24 * 7, // 7 days (match your JWT expiration)
@@ -25,7 +29,7 @@ export async function setAuthTokens(
   if (refreshToken) {
     cookieStore.set(REFRESH_TOKEN_COOKIE, refreshToken, {
       httpOnly: true,
-      secure: isProd,
+      secure: isSecure,
       sameSite: "lax",
       path: "/",
       maxAge: 60 * 60 * 24 * 30, // 30 days

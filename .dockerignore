@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.gitignore
+.env*
+Dockerfile
+.dockerignore
+docker-compose*.yml
+raziArch.md
+README.md
+AGENTS.md
+npm-debug.log*

@@ -1,0 +1,18 @@
+# HTTP only for now (":80" = any host/IP, no automatic HTTPS).
+#
+# LATER, when you have a domain: replace ":80" with "your-domain.com"
+# (and DNS pointing at this server). Caddy then gets and renews the
+# Let's Encrypt certificate automatically. Nothing else here changes.
+:80 {
+	encode zstd gzip
+
+	# Backend API
+	handle /api/* {
+		reverse_proxy api:8080
+	}
+
+	# Everything else -> Next.js frontend
+	handle {
+		reverse_proxy frontend:3000
+	}
+}

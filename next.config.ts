@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  output: "standalone", // required for the slim Docker runtime image
   experimental: {
     agentFeedback: true,
   },
