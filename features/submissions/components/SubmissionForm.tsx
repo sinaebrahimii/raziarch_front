@@ -106,11 +106,15 @@ export default function SubmissionForm() {
     const selected = Array.from(event.target.files ?? []);
     event.target.value = "";
 
-    setFiles((prev) => ({ ...prev, [field]: selected }));
+    const config = SUBMISSION_FIELDS[field];
+    const nextSelected =
+      config.max > 1 ? [...files[field], ...selected] : selected;
+
+    setFiles((prev) => ({ ...prev, [field]: nextSelected }));
     setApiError(null);
     setFieldErrors((prev) => ({
       ...prev,
-      [field]: validateField(field, selected) ?? undefined,
+      [field]: validateField(field, nextSelected) ?? undefined,
     }));
   }
 
