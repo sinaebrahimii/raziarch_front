@@ -1,5 +1,6 @@
 "use server";
 
+import { redirect } from "next/navigation";
 import { cookies } from "next/headers";
 
 const ACCESS_TOKEN_COOKIE = "access_token";
@@ -41,4 +42,9 @@ export async function clearAuthTokens() {
   const cookieStore = await cookies();
   cookieStore.delete(ACCESS_TOKEN_COOKIE);
   cookieStore.delete(REFRESH_TOKEN_COOKIE);
+}
+
+export async function logout() {
+  await clearAuthTokens();
+  redirect("/");
 }

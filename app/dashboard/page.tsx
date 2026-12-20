@@ -1,5 +1,6 @@
 import Link from "next/link";
 import DashboardData from "@/features/dashboard/components/DashboardData";
+import { logout } from "@/lib/auth";
 
 const menuItems = [
   {
@@ -43,12 +44,14 @@ export default function DashboardPage() {
             </div>
           </Link>
 
-          <Link
-            href="/dashboard/submissions"
-            className="border border-[#c9c6bb] px-4 py-2.5 text-xs transition-colors hover:border-[#191916]"
-          >
-            ارسال آثار ←
-          </Link>
+          <form action={logout}>
+            <button
+              type="submit"
+              className="border border-[#bd5736] px-4 py-2.5 text-xs text-[#bd5736] transition-colors hover:bg-[#bd5736] hover:text-white"
+            >
+              خروج
+            </button>
+          </form>
         </div>
       </header>
 
