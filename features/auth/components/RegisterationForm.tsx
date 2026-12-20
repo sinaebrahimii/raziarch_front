@@ -268,7 +268,7 @@ export default function RegistrationForm() {
       <div>
         <div className="mb-4 flex items-center justify-between">
           <span className="text-[10px] tracking-wider text-[#77756e]">
-            ۰۱ // شیوه شرکت در مسابقه
+            شیوه شرکت در مسابقه
           </span>
         </div>
 
@@ -347,7 +347,7 @@ export default function RegistrationForm() {
           {(participationType) => (
             <div className="mb-7">
               <span className="text-[10px] tracking-wider text-[#77756e]">
-                ۰۲ // اطلاعات حساب کاربری{" "}
+                اطلاعات حساب کاربری{" "}
                 {participationType === "team" ? "(سرگروه)" : "(شرکت‌کننده)"}
               </span>
               <p className="mt-2 text-xs text-[#66645d]">
@@ -687,7 +687,7 @@ export default function RegistrationForm() {
             <div className="space-y-8 border-t border-[#c9c6bb] pt-8">
               <div>
                 <span className="text-[10px] tracking-wider text-[#77756e]">
-                  ۰۳ // مشخصات تیم و اعضا
+                  مشخصات تیم و اعضا
                 </span>
                 <p className="mt-2 text-xs text-[#66645d]">
                   نام گروه و مشخصات اعضای تیم را وارد کنید. هر تیم می‌تواند

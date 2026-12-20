@@ -162,7 +162,7 @@ export default function Home() {
         {/* Text */}
         <div className="flex min-w-0 flex-col justify-center px-5 py-12 sm:px-6 sm:py-14 md:px-12 md:py-20 lg:min-h-[590px]">
           <div className="mb-6 text-[11px] tracking-[0.1em] text-[#77756e]">
-            ۰۱ // مسابقه طراحی نمای ایرانی
+            مسابقه طراحی نمای ایرانی
           </div>
 
           <h1 className="max-w-[680px] font-serif text-4xl leading-[1.4] tracking-tight sm:text-5xl sm:leading-[1.35] md:text-6xl lg:text-[65px]">
@@ -244,7 +244,7 @@ export default function Home() {
       >
         <div className="min-w-0 px-5 py-10 sm:px-6 sm:py-12 md:px-12 md:py-16">
           <p className="mb-6 text-[10px] tracking-wider text-[#77756e]">
-            ۰۲ // معرفی مسابقه
+            معرفی مسابقه
           </p>
 
           <h2 className="max-w-[600px] font-serif text-3xl leading-[1.6] sm:text-4xl md:text-5xl">
@@ -313,7 +313,7 @@ export default function Home() {
       >
         <div className="mb-10">
           <p className="mb-5 text-[10px] tracking-wider text-[#77756e]">
-            ۰۳ // جوایز و تقدیرها
+            جوایز و تقدیرها
           </p>
 
           <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl">
@@ -369,7 +369,7 @@ export default function Home() {
         className="w-full border-b border-[#c9c6bb] px-5 py-10 sm:px-6 sm:py-12 md:px-9 md:py-14"
       >
         <p className="mb-5 text-[10px] tracking-wider text-[#77756e]">
-          ۰۴ // مراحل شرکت در مسابقه
+          مراحل شرکت در مسابقه
         </p>
 
         <h2 className="mb-10 font-serif text-3xl sm:text-4xl">
@@ -409,7 +409,7 @@ export default function Home() {
       <section className="grid w-full grid-cols-1 border-b border-[#c9c6bb] lg:grid-cols-2">
         <div className="px-5 py-10 sm:px-6 md:px-12 md:py-14">
           <p className="mb-5 text-[10px] tracking-wider text-[#77756e]">
-            ۰۵ // برگزارکنندگان
+            برگزارکنندگان
           </p>
 
           <h2 className="font-serif text-3xl sm:text-4xl">
@@ -457,7 +457,7 @@ export default function Home() {
       >
         <div className="min-w-0">
           <p className="mb-4 text-[10px] tracking-wider text-[#77756e]">
-            ۰۶ // شرکت در مسابقه
+            شرکت در مسابقه
           </p>
 
           <h2 className="font-serif text-3xl leading-relaxed sm:text-4xl md:text-5xl">

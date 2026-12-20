@@ -18,7 +18,8 @@ const FIELD_LABELS: Record<SubmissionField, string> = {
 };
 
 const FIELD_HINTS: Record<SubmissionField, string> = {
-  sheets: "۱ تا ۲ فایل تصویری — JPG، PNG یا WebP — حداکثر ۵۰ مگابایت برای هر فایل",
+  sheets:
+    "۱ تا ۲ فایل تصویری — JPG، PNG یا WebP — حداکثر ۵۰ مگابایت برای هر فایل",
   plans: "۱ فایل — PDF، PNG یا JPG — حداکثر ۵۰ مگابایت",
   materials: "۱ فایل — PDF، PNG یا JPG — حداکثر ۵۰ مگابایت",
 };
@@ -44,10 +45,7 @@ function getExtension(fileName: string): string {
   return fileName.slice(dotIndex).toLowerCase();
 }
 
-function validateField(
-  field: SubmissionField,
-  files: File[],
-): string | null {
+function validateField(field: SubmissionField, files: File[]): string | null {
   const config = SUBMISSION_FIELDS[field];
   const label = FIELD_LABELS[field];
 
@@ -234,7 +232,7 @@ export default function SubmissionForm() {
     >
       <div>
         <span className="text-[10px] tracking-wider text-[#77756e]">
-          ۰۱ // فایل‌های اثر
+          فایل‌های اثر
         </span>
         <p className="mt-2 text-xs leading-6 text-[#66645d]">
           هر سه بخش اجباری است. فایل‌ها را در دسته‌های مشخص‌شده بارگذاری کنید.

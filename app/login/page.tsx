@@ -15,7 +15,7 @@ export default function LoginPage() {
         <header className="flex items-center justify-between border-b border-[#c9c6bb] pb-5">
           <Link href="/" className="min-w-0">
             <div className="font-serif text-xl tracking-tight sm:text-2xl">
-              رویداد ۱۴۰۵
+              مسابقه طراحی نمای ایرانی{" "}
             </div>
             <div className="mt-1 text-[9px] tracking-[0.12em] text-[#77756e]">
               INTERNATIONAL ARCHITECTURE COMPETITION
@@ -38,7 +38,7 @@ export default function LoginPage() {
         </div>
 
         <footer className="border-t border-[#c9c6bb] pt-5 font-sans text-[10px] font-medium text-[#77756e]">
-          رویداد ۱۴۰۵ © تمامی حقوق محفوظ است.
+          تمامی حقوق محفوظ است.
         </footer>
       </section>
 

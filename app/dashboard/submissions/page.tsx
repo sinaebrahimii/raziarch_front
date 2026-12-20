@@ -12,9 +12,9 @@ export default function SubmissionsPage() {
         <div className="mx-auto flex min-h-[76px] w-full max-w-[1600px] items-center justify-between gap-3 px-4 py-4 sm:gap-6 sm:px-5 md:px-9">
           <Link href="/" className="min-w-0 shrink-0">
             <div className="font-serif text-xl tracking-tight sm:text-2xl md:text-3xl">
-              رویداد ۱۴۰۵
+              مسابقه طراحی نمای ایرانی{" "}
             </div>
-            <div className="mt-1 hidden text-[9px] tracking-[0.12em] text-[#77756e] sm:block md:text-[10px]">
+            <div className="mt-1 hidden text-[25px] tracking-[0.12em] text-[#77756e] sm:block md:text-[10px]">
               INTERNATIONAL ARCHITECTURE COMPETITION
             </div>
           </Link>
@@ -34,7 +34,7 @@ export default function SubmissionsPage() {
         <aside className="min-w-0 px-5 py-10 sm:px-6 sm:py-12 md:px-12 md:py-16 lg:col-span-5">
           <div className="lg:sticky lg:top-10">
             <p className="mb-5 text-[10px] tracking-wider text-[#77756e]">
-              سامانه ارسال آثار // رویداد ۱۴۰۵
+              سامانه ارسال آثار
             </p>
 
             <h1 className="font-serif text-3xl leading-[1.45] sm:text-4xl md:text-5xl">
@@ -52,8 +52,8 @@ export default function SubmissionsPage() {
               <div className="flex items-start gap-3">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0D5262]" />
                 <p className="leading-6">
-                  <strong className="text-[#191916]">شیت‌های پروژه:</strong>{" "}
-                  ۱ تا ۲ فایل تصویری با فرمت JPG، PNG یا WebP
+                  <strong className="text-[#191916]">شیت‌های پروژه:</strong> ۱
+                  تا ۲ فایل تصویری با فرمت JPG، PNG یا WebP
                 </p>
               </div>
 
@@ -68,10 +68,8 @@ export default function SubmissionsPage() {
               <div className="flex items-start gap-3">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0D5262]" />
                 <p className="leading-6">
-                  <strong className="text-[#191916]">
-                    فایل‌های متریال:
-                  </strong>{" "}
-                  ۱ فایل با فرمت PDF، PNG یا JPG
+                  <strong className="text-[#191916]">فایل‌های متریال:</strong> ۱
+                  فایل با فرمت PDF، PNG یا JPG
                 </p>
               </div>
 
@@ -104,7 +102,6 @@ export default function SubmissionsPage() {
       {/* FOOTER */}
       <footer className="mx-auto flex w-full max-w-[1600px] flex-col justify-between gap-4 px-5 py-7 font-sans text-[10px] font-medium text-[#77756e] sm:px-6 md:flex-row md:items-center md:px-9">
         <span>رویداد ۱۴۰۵ © تمامی حقوق محفوظ است.</span>
-        <span>مسابقه بین‌المللی معماری و مهندسی</span>
       </footer>
     </main>
   );
