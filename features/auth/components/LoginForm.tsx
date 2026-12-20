@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useForm } from "@tanstack/react-form";
 import { setAuthTokens } from "@/lib/auth";
+import { API_BASE_URL } from "@/lib/utils";
 
 interface LoginResponse {
   token?: string;
@@ -17,8 +18,6 @@ export interface LoginFormValues {
   phoneNumber: string;
   password: string;
 }
-
-const API_BASE_URL = "http://localhost:5136";
 
 function toEnglishDigits(input: string): string {
   return input

@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { useForm } from "@tanstack/react-form";
 import { setAuthTokens } from "@/lib/auth";
+import { API_BASE_URL } from "@/lib/utils";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 
@@ -36,10 +37,6 @@ export interface RegistrationFormValues {
   teamName: string;
   members: TeamMember[];
 }
-
-// const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL ?? "";
-
-const API_BASE_URL = "http://localhost:5136";
 
 const MAX_TEAM_MEMBERS = 4;
 
