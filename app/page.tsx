@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import SiteVideoGallery from "@/components/SiteVideoGallery";
 
 const stats = [
   {
@@ -115,6 +116,13 @@ export default function Home() {
               className="transition-colors hover:text-[#0D5262]"
             >
               محورهای طراحی
+            </a>
+
+            <a
+              href="#site-videos"
+              className="transition-colors hover:text-[#0D5262]"
+            >
+              ویدیوهای سایت
             </a>
 
             <a
@@ -305,6 +313,9 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      {/* SITE VIDEOS */}
+      <SiteVideoGallery />
 
       {/* AWARDS */}
       <section
